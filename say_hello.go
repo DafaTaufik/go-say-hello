@@ -1,5 +1,5 @@
 package gosayhello
 
-func SayHello() string {
-	return "Say hello dari package nih, tambahan update terbaru"
+func SayHello(name string) string {
+	return "Say hello dari package nih, tambahan update terbaru + major update name" + name
 }
